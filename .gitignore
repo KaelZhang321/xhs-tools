@@ -1,0 +1,34 @@
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*
+secrets*
+
+# Build and deps
+node_modules/
+dist/
+build/
+*.crx
+*.xpi
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Cache
+.cache/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
